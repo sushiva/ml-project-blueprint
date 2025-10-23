@@ -177,20 +177,4 @@ ml-project-blueprint/
 ├── environment.yml                    # Conda environment specification
 └── README.md                          # Project documentation
 ```
-
-## License
-
-This project is licensed under a custom **Personal Use License**.
-
-You are free to:
-- Use the code for personal or educational purposes
-- Publish your own fork or modified version on GitHub **with attribution**
-
-You are **not allowed to**:
-- Use this code or its derivatives for commercial purposes
-- Resell or redistribute the code as your own product
-- Remove or change the license or attribution
-
-For any use beyond personal or educational purposes, please contact the author for written permission.
-
 </div> 
